@@ -1,0 +1,80 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info
+dist-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# Entorno virtual
+.venv/
+venv/
+ENV/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Carpetas de imágenes temporales/generadas
+frames_con_rectangulos/
+imagenes_generadas/
+imagenes_rectangulos_aleatorios/
+
+# Scripts de prueba (misc)
+misc/
+
+# Modelos entrenados (opcional, comentar si quieres versionarlos)
+# modelo/*.pt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Logs
+*.log
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.AppleDouble
+.LSOverride
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# Documentos generados
+*.docx
+*.pdf
+
+# Videos (opcional, comentar si quieres versionarlos)
+*.mp4
+*.avi
+*.mov
+*.mkv

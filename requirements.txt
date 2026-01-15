@@ -1,0 +1,12 @@
+# Dependencias para el detector de rectángulos negros
+torch>=1.9.0
+torchvision>=0.10.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+Pillow>=8.0.0
+matplotlib>=3.3.0
+ultralytics>=8.0.0
+
+# Para el GUI principal (ya existentes)
+PyQt5>=5.15.0
+python-docx>=0.8.11
